@@ -2,3 +2,7 @@ Hello, GitHub!
 
 This is my first file.
 I am learning how to use GitHub.
+
+My second day on GitHub!
+
+I am learning something new.
